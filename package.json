@@ -1,0 +1,8 @@
+{
+  "name": "vaibhav-agarwal-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
